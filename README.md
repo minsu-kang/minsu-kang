@@ -3,6 +3,11 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/minsu-kang"><img src="https://img.shields.io/badge/English-selected-6D28D9?style=for-the-badge" alt="English"></a>
+  <a href="https://github.com/minsu-kang/minsu-kang/blob/main/README.ko.md"><img src="https://img.shields.io/badge/%ED%95%9C%EA%B5%AD%EC%96%B4-switch-374151?style=for-the-badge" alt="한국어"></a>
+</p>
+
+<p align="center">
   <a href="https://github.com/minsu-kang">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=8B5CF6&center=true&vCenter=true&width=620&lines=Software+engineer+in+Prague+%F0%9F%87%A8%F0%9F%87%BF;Building+integrations+and+developer+tools;Turning+plain+language+into+workflows;TypeScript+%E2%80%A2+Node.js+%E2%80%A2+Electron+%E2%80%A2+LLMs" alt="Typing intro">
   </a>

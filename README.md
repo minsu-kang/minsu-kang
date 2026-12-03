@@ -19,8 +19,8 @@
 ```ts
 const minsu = {
   location: "Prague, Czech Republic",
-  previously: "Integration Engineer @ Make",
-  building: ["local-first automation", "AI coding plugins", "developer tools"],
+  previously: "Software Engineer @ Make",
+  building: ["API integrations", "workflow automation with LLM", "AI coding plugins", "developer tools"],
   languages: ["TypeScript", "JavaScript", "SQL"],
   currentlyHacking: "rill, a local-first workflow app",
 };
